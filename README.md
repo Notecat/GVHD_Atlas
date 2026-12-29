@@ -34,6 +34,6 @@ The study used a fully MHC-mismatched C57BL/6-to-BALB/c bone marrow transplantat
 
 ## Data availability and study reference
 
-The study lists **CNP0009533** as the sequencing-data accession. The `data/` directory contains processed resources used by the atlas browser.
+The study lists **CNP0009533** as the sequencing-data accession.
 
 *A cross-organ single-cell and spatial transcriptomic atlas defines hematolymphoid-organ remodeling and tissue-specific injury in acute graft-versus-host disease.*
