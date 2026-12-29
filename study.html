@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Study design and Method | GVHD Atlas</title>
+  <link rel="icon" href="assets/atlas-icon.png">
+  <link rel="stylesheet" href="assets/atlas.css">
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/study.css">
+</head>
+<body>
+<header class="site-header" id="top">
+  <div class="shell header-inner">
+    <a href="index.html" class="identity"><span class="mark"><i></i><i></i><i></i><i></i></span><span>GVHD<span class="identity-light"> Atlas</span></span></a>
+    <nav class="atlas-navigation" aria-label="Site">
+      <a href="index.html#atlas">Atlas Explorer</a>
+      <a href="study.html" aria-current="page">Study design and Method</a>
+      <a href="index.html#data">Data</a>
+    </nav>
+  </div>
+</header>
+<main class="shell methods">
+  <h1>Study design and Method</h1>
+  <p class="methods-intro">The atlas compares transplantation control and acute graft-versus-host disease (aGVHD) in mice on day 14. Single-cell RNA sequencing covers eight organs. Stereo-seq covers seven.</p>
+  <nav class="method-contents" aria-label="On this page">
+    <a href="#model">Mouse model</a>
+    <a href="#sampling">Tissue collection and sequencing</a>
+    <a href="#analysis">Data analysis</a>
+  </nav>
+  <section id="model" aria-labelledby="model-heading">
+    <h2 id="model-heading">Mouse model</h2>
+    <p>The study used a fully MHC-mismatched C57BL/6-to-BALB/c transplantation model. Age-matched BALB/c recipients received 8 Gy total-body irradiation before transplantation. Transplantation controls received 5 × 10⁶ T-cell-depleted donor bone marrow cells. The aGVHD group received the same marrow graft plus 5 × 10⁵ donor splenic T cells. The Laboratory Animal Center of Zhejiang University approved the animal experiments.</p>
+    <figure>
+      <a href="assets/study-model.png" aria-label="View Figure 1A at full size"><img src="assets/study-model.png" alt="Mouse transplantation model showing donor cells, irradiation, control and aGVHD grafts, and organ assessment from days 7 to 21."></a>
+      <figcaption><strong>Figure 1A.</strong> Transplantation groups and the timeline for flow cytometry and histology.</figcaption>
+    </figure>
+  </section>
+  <section id="sampling" aria-labelledby="sampling-heading">
+    <h2 id="sampling-heading">Tissue collection and sequencing</h2>
+    <p>On day 14, the study collected bone marrow, thymus, spleen, skin, small intestine, colon, liver and brain from both groups. Brain collection followed perfusion with cold PBS.</p>
+    <figure>
+      <a href="assets/study-sequencing.png" aria-label="View Figure 2A at full size"><img src="assets/study-sequencing.png" alt="Day 14 organ collection leads to cell suspensions for 10x scRNA-seq and frozen sections for Stereo-seq and H&amp;E staining."></a>
+      <figcaption><strong>Figure 2A.</strong> Day 14 tissue collection and sample preparation for both sequencing assays. Bone marrow was profiled by scRNA-seq only.</figcaption>
+    </figure>
+    <div class="method-columns">
+      <div>
+        <h3>Single-cell RNA sequencing</h3>
+        <p>Tissues were dissociated using organ-specific methods. Cell suspensions that passed viability assessment were loaded on a 10x Genomics Chromium Controller for single-cell 3′ gene-expression library preparation.</p>
+      </div>
+      <div>
+        <h3>Stereo-seq</h3>
+        <p>Seven organs were embedded in OCT and cryosectioned at 10 µm. Sections went onto Stereo-seq capture chips, and adjacent sections were collected for H&amp;E. Permeabilization was optimized for each tissue, and libraries were sequenced on DNBSEQ-T7.</p>
+      </div>
+    </div>
+  </section>
+  <section id="analysis" aria-labelledby="analysis-heading">
+    <h2 id="analysis-heading">Data analysis</h2>
+    <div class="method-columns">
+      <div>
+        <h3>Single-cell processing</h3>
+        <p>Seurat was used for quality filtering, normalization, variable-feature selection, scaling and PCA. Harmony corrected batch effects. The study used UMAP and graph-based clustering, then assigned cell identities from canonical markers.</p>
+      </div>
+      <div>
+        <h3>Spatial processing</h3>
+        <p>The SAW pipeline assigned reads to spatial coordinates and genes. Counts were aggregated at bin50 resolution. Seurat supported filtering, SCTransform and clustering. Spatial labels came from cluster markers or from the dominant cell type estimated by TACCO using the single-cell reference.</p>
+      </div>
+    </div>
+    <h3>Downstream analyses</h3>
+    <p>The study used differential expression and pathway enrichment to compare conditions, Monocle 3 to examine cell-state trajectories, and CellChat and LARIS to infer ligand–receptor interactions. Hotspot identified spatial gene modules. CoVarNet and pySCENIC characterized cross-tissue cellular coordination and regulatory activity.</p>
+    <h3>Expression values in the atlas</h3>
+    <p>The browser displays the stored normalized RNA layer for single-cell data and log-transformed counts per 10,000 within each spatial bin. Spatial expression charts summarize bins by annotation. The paired control and GVHD views share a color scale and each uses its original section coordinates.</p>
+  </section>
+</main>
+<footer class="site-footer"><div class="shell"><span>GVHD Atlas &nbsp; / &nbsp; Mus musculus</span><a href="#top">Back to top ↑</a></div></footer>
+</body>
+</html>

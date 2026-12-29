@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GVHD Atlas | Single-cell and spatial transcriptomics in mice</title>
+<link rel="icon" href="assets/atlas-icon.png"><link rel="stylesheet" href="assets/atlas.css"><link rel="stylesheet" href="assets/site.css">
+</head><body>
+<header class="site-header" id="top"><div class="shell header-inner">
+<a href="#top" class="identity"><span class="mark"><i></i><i></i><i></i><i></i></span><span>GVHD<span class="identity-light"> Atlas</span></span></a>
+<nav class="atlas-navigation" aria-label="Site"><a href="#atlas">Atlas Explorer</a><a href="study.html">Study design and Method</a><a href="#data">Data</a></nav></div></header>
+<main>
+<section class="hero"><div class="shell hero-inner">
+<div class="hero-copy"><p class="eyebrow">MOUSE ATLAS &nbsp; / &nbsp; TRANSPLANTATION</p>
+<h1>Acute GVHD across tissues</h1>
+<p>Explore single-cell and spatial gene expression in a mouse model of acute graft-versus-host disease.</p>
+<a class="primary" href="#atlas">Explore the atlas &nbsp; ↓</a></div>
+<figure class="hero-art"><canvas id="hero"></canvas><figcaption id="hero-note"></figcaption></figure>
+</div></section>
+<section class="shell atlas-section" id="atlas"><div class="section-heading"><div><h2>Atlas Explorer</h2>
+<p id="stats">Explore annotated cells and tissue sections.</p></div></div>
+<div class="workspace">
+<aside class="tissues"><div class="tissue-heading"><h3>Tissues</h3><span id="tissue-count">8</span></div><div id="tissues" class="tissue-list"></div></aside>
+<section class="panel"><div class="panel-head"><div class="panel-title"><h3 id="tissue"></h3><span id="tissue-en"></span></div><span class="mode-label" id="count"></span></div>
+<div class="tabs" id="tabs"><button data-tab="rna">Single-cell UMAP</button><button data-tab="spatial">Spatial Atlas</button><button data-tab="analysis">Gene Analysis</button></div>
+<div class="controls">
+<label class="filter" id="modbox">Data type<select id="mod"><option value="rna">Single-cell</option><option value="spatial">Spatial</option></select></label>
+<div class="filter" id="groups">Group<div class="segments"><button data-g="all">Both</button><button data-g="0">Ctrl</button><button data-g="1">GVHD</button></div></div>
+<label class="filter" id="annbox">Annotation<select id="ann"><option value="celltype">Cell type</option><option value="pred_celltype">Predicted cell type</option></select></label>
+<form class="analysis-gene-box" id="search">
+<label class="filter" for="analysis-gene">Gene symbol</label><div class="analysis-gene-control"><input type="search" autocomplete="off" required id="analysis-gene" placeholder="Search genes" aria-controls="analysis-options"><button class="button primary" type="submit">Search</button></div>
+<ul id="analysis-options" hidden></ul></form></div>
+<div role="status" id="notice"></div>
+<div id="content"></div>
+</section></div></section>
+<section id="data" class="shell"><h2>Data coverage</h2>
+<p>Counts refer to cells or spatial bins. Gene totals include all features in the source RNA layer, including those with zero detected expression. Select a tissue above to export its gene summaries.</p>
+<div class="analysis-table-scroll"><table id="coverage"><thead><tr><th>Tissue</th><th>Assay</th><th>Ctrl</th><th>GVHD</th><th>Genes</th></tr></thead><tbody></tbody></table></div>
+<p>Single-cell values are taken from the RNA data layer. Spatial values are log1p of RNA counts per 10,000 within each bin. Means include zeros. Compare groups within the same assay. The two assays use different processing methods.</p></section>
+</main><footer class="site-footer"><div class="shell"><span>GVHD Atlas &nbsp; / &nbsp; Mus musculus</span><a href="#top">Back to top ↑</a></div></footer>
+<script src="assets/config.js"></script><script type="module" src="assets/atlas.mjs"></script>
+<script>if(location.protocol==='file:')document.getElementById('notice').textContent='Open Start Atlas.exe in the parent folder to view the atlas over localhost.'</script>
+</body></html>

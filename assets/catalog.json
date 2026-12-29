@@ -1,0 +1,114 @@
+[
+  {
+    "name": "Thymus",
+    "key": "Thymus_data",
+    "ctrl": 10876,
+    "gvhd": 20096,
+    "genes": 22183,
+    "spatial": [
+      "thymus_b_new",
+      "thymus_g_new"
+    ],
+    "b": 4106,
+    "g": 4570,
+    "bg": 25388,
+    "gg": 25369
+  },
+  {
+    "name": "Bone marrow",
+    "key": "BM_data",
+    "ctrl": 25079,
+    "gvhd": 9157,
+    "genes": 20699
+  },
+  {
+    "name": "Spleen",
+    "key": "Spleen_data",
+    "ctrl": 15394,
+    "gvhd": 17481,
+    "genes": 22709,
+    "spatial": [
+      "spleen_b_annotation",
+      "spleen_g_annotation"
+    ],
+    "b": 50684,
+    "g": 64562,
+    "bg": 31079,
+    "gg": 30590
+  },
+  {
+    "name": "Skin",
+    "key": "Skin_data",
+    "ctrl": 14515,
+    "gvhd": 12839,
+    "genes": 23891,
+    "spatial": [
+      "skin_b_filtered",
+      "skin_g_filtered"
+    ],
+    "b": 6923,
+    "g": 5244,
+    "bg": 28236,
+    "gg": 28427
+  },
+  {
+    "name": "Colon",
+    "key": "Colon_data",
+    "ctrl": 12373,
+    "gvhd": 9970,
+    "genes": 24053,
+    "spatial": [
+      "large_b_new",
+      "large_g_new"
+    ],
+    "b": 31285,
+    "g": 53000,
+    "bg": 29468,
+    "gg": 30075
+  },
+  {
+    "name": "Small intestine",
+    "key": "Intestine_data",
+    "ctrl": 8330,
+    "gvhd": 6576,
+    "genes": 22041,
+    "spatial": [
+      "small_b_new",
+      "small_g_new"
+    ],
+    "b": 6444,
+    "g": 30664,
+    "bg": 28869,
+    "gg": 30564
+  },
+  {
+    "name": "Liver",
+    "key": "Liver_data",
+    "ctrl": 11335,
+    "gvhd": 22978,
+    "genes": 23164,
+    "spatial": [
+      "liver_b_new",
+      "liver_g_new"
+    ],
+    "b": 88510,
+    "g": 92984,
+    "bg": 26426,
+    "gg": 27711
+  },
+  {
+    "name": "Brain",
+    "key": "Brain_data",
+    "ctrl": 6096,
+    "gvhd": 17743,
+    "genes": 22976,
+    "spatial": [
+      "brain_b_annotated",
+      "brain_g_annotated"
+    ],
+    "b": 115211,
+    "g": 112732,
+    "bg": 30106,
+    "gg": 30683
+  }
+]
