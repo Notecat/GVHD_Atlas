@@ -1,5 +1,7 @@
 # GVHD Atlas
 
+**[Open the interactive GVHD Atlas](https://notecat.github.io/GVHD_Atlas/)** · [Study design and Method](https://notecat.github.io/GVHD_Atlas/study.html) · [Data coverage](https://notecat.github.io/GVHD_Atlas/#data)
+
 GVHD Atlas is an interactive resource for exploring acute graft-versus-host disease (aGVHD) across organs in mice. It combines single-cell RNA sequencing and Stereo-seq spatial transcriptomics to show how cell populations, tissue organization, and gene expression differ between transplantation controls and aGVHD.
 
 ## Data coverage
